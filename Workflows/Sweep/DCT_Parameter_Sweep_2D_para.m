@@ -14,7 +14,7 @@
 % economy. The shift map is parameterized with 2 parameters to limit the
 % design space. 
 %
-% Copyright 2014-2025 The MathWorks, Inc.
+% Copyright 2014-2026 The MathWorks, Inc.
 
 %% Model
 

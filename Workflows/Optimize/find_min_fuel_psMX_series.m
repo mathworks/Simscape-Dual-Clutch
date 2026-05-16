@@ -16,7 +16,7 @@
 % capture the results of each test and animate the evolution of the shift
 % map.
 %
-% Copyright 2014-2025 The MathWorks, Inc.
+% Copyright 2014-2026 The MathWorks, Inc.
 
 %% Setup Optimization
 % Setup model 

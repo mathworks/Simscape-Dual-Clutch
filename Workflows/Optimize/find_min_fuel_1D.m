@@ -14,7 +14,7 @@
 % maximizes fuel economy. The shift map is parameterized with a single
 % parameter to limit the design space.
 %
-% Copyright 2014-2025 The MathWorks, Inc.
+% Copyright 2014-2026 The MathWorks, Inc.
 
 %% Setup Optimization
 % Setup model 

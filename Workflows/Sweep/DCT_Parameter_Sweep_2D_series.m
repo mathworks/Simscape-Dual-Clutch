@@ -15,7 +15,7 @@
 % design space. The sweep is run on a single core so that we can capture
 % the shift map at each test and animate the evolution of the map.
 %
-% Copyright 2014-2025 The MathWorks, Inc.
+% Copyright 2014-2026 The MathWorks, Inc.
 
 %% Model
 
